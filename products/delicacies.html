@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kakanin | Caraga Delicacies</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-brown: #5d4037;
+            --warm-bg: #fff9f0;
+            --accent-gold: #d4a373;
+            --soft-cream: #fefae0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--warm-bg);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-brown);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(93, 64, 55, 0.7), rgba(93, 64, 55, 0.7)), 
+                        url('https://myblogsforlife.video.blog/wp-content/uploads/2018/10/368a8-vikingsmegamallindependencedaymenu09.jpg?w=1100');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.9) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--primary-brown);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--primary-brown) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--soft-cream);
+            color: var(--primary-brown);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--accent-gold);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--accent-gold);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: var(--primary-brown);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Kakanin</h1>
+        <p class="lead text-uppercase tracking-widest">Caraga's Heritage Rice Delicacies</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-leaf me-2"></i>Traditional Craft</span>
+                <h2 class="mb-4">The Sweet Bounty of Caraga</h2>
+                <p class="text-muted lh-lg">
+                    <strong>Sayongsong</strong> and <strong>Palagsing</strong> are iconic rice-based treats that define the festive spirit of Region XIII. These delicacies are prepared using glutinous rice and fresh coconut milk, often wrapped in native leaves that infuse them with a distinct, earthy aroma.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-map-marked-alt feature-icon"></i>
+                            <h6>Region</h6>
+                            <p class="small mb-0 text-muted">Caraga Region XIII</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-birthday-cake feature-icon"></i>
+                            <h6>Occasion</h6>
+                            <p class="small mb-0 text-muted">Fiestas & Holidays</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-mortar-pestle me-2 text-primary"></i>Product Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Key Ingredients:</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Glutinous Rice</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Coconut Milk</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Muscovado Sugar</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Unique Features:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Distinct Texture:</strong> A perfect balance of chewy and soft.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Traditional Wraps:</strong> Uses Hagikhik or Banana leaves.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Local Heritage:</strong> Recipes passed through generations.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: var(--soft-cream); border: 1px dashed var(--accent-gold);">
+                    <p class="small mb-0"><strong>Serving Suggestion:</strong> Best enjoyed as a mid-afternoon snack (Merienda) paired with hot native chocolate or coffee.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Visual Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSWdIdqV0zm5ko1JiZYR4-7XKCZknHiXj7fw&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSWdIdqV0zm5ko1JiZYR4-7XKCZknHiXj7fw&s" class="gallery-img shadow" alt="Kakanin Variety">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://phworldexpo.tpb.gov.ph/wp-content/uploads/2025/04/palagsing.png" class="glightbox">
+                    <img src="https://phworldexpo.tpb.gov.ph/wp-content/uploads/2025/04/palagsing.png" class="gallery-img shadow" alt="Palagsing">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzmchFeNMo4KBrWT9EsYIEOZdWpGLsc2bDQ&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzmchFeNMo4KBrWT9EsYIEOZdWpGLsc2bDQ&s" class="gallery-img shadow" alt="Sayongsong">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">Caraga Heritage Collection</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

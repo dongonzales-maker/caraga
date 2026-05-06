@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Banig & Rattan | Handwoven Heritage</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --forest-green: #2d4f1e;
+            --sage-light: #e8f0e6;
+            --woven-tan: #d2b48c;
+            --natural-bg: #fdfdfb;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--natural-bg);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--forest-green);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(45, 79, 30, 0.6), rgba(45, 79, 30, 0.6)), 
+                        url('https://allaboutbanig.wordpress.com/wp-content/uploads/2013/02/pilipino2.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--forest-green);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--forest-green) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--sage-light);
+            color: var(--forest-green);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid rgba(45, 79, 30, 0.2);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--woven-tan);
+            transform: translateY(-5px);
+            background-color: #fcfaf7;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--woven-tan);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: var(--forest-green);
+            color: var(--sage-light);
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Banig & Rattan</h1>
+        <p class="lead text-uppercase tracking-widest">The Handwoven Threads of Caraga</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-seedling me-2"></i>Eco-Friendly Artistry</span>
+                <h2 class="mb-4">The Weave of Tradition</h2>
+                <p class="text-muted lh-lg">
+                    In the coastal and indigenous heartlands of Caraga, weaving is a silent language. Using sustainable <strong>Pandan</strong> leaves and durable <strong>Rattan</strong>, local artisans create intricate patterns that serve both functional and decorative purposes. Every weave tells a story of patience, skill, and a deep connection to the natural environment.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-hands feature-icon"></i>
+                            <h6>Method</h6>
+                            <p class="small mb-0 text-muted">100% Hand-woven</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-home feature-icon"></i>
+                            <h6>Usage</h6>
+                            <p class="small mb-0 text-muted">Home & Lifestyle</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-microscope me-2 text-primary"></i>Craft Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Sustainable Materials:</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Sun-dried Pandan</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Natural Rattan</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Organic Dyes</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Artisan Qualities:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Climate-Cool:</strong> Natural fibers remain cool to the touch.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Zero Waste:</strong> Made from biodegradable, forest-grown materials.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Generational Skill:</strong> Patterns unique to Caraga indigenous groups.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: var(--sage-light); border: 1px dashed var(--forest-green);">
+                    <p class="small mb-0"><strong>Artisan Fact:</strong> A single high-quality sleeping mat (Banig) can take several days or even weeks to complete, depending on the complexity of the pattern.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Craftsmanship Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_WGR3vwuOAVK1_VXx5nCV6kL7zHaY8K-7jQ&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_WGR3vwuOAVK1_VXx5nCV6kL7zHaY8K-7jQ&s" class="gallery-img shadow" alt="Woven Baskets">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://static.wixstatic.com/media/1bce5d_8fcb20b08e8e45429eb551ef8843aae5~mv2.jpg" class="glightbox">
+                    <img src="https://static.wixstatic.com/media/1bce5d_8fcb20b08e8e45429eb551ef8843aae5~mv2.jpg" class="gallery-img shadow" alt="Banig Patterns">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/588003ce686d467d8b3c8e9442241217~tplv-o3syd03w52-crop-webp:950:950.webp?dr=15592&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=e1be8f53&idc=my&from=2378011839" class="glightbox">
+                    <img src="https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/588003ce686d467d8b3c8e9442241217~tplv-o3syd03w52-crop-webp:950:950.webp?dr=15592&t=555f072d&ps=933b5bde&shp=8dbd94bf&shcp=e1be8f53&idc=my&from=2378011839" class="gallery-img shadow" alt="Rattan Accessories">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">Caraga Cultural Identity</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

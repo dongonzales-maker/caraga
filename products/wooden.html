@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wooden Handicrafts | Caraga Artisan Carvings</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --deep-mahogany: #4e342e;
+            --warm-cedar: #8d6e63;
+            --wood-grain: #d7ccc8;
+            --canvas-bg: #fdfaf9;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--canvas-bg);
+            color: #3e2723;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--deep-mahogany);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(78, 52, 46, 0.7), rgba(78, 52, 46, 0.7)), 
+                        url('https://www.woodly.in/assets/images/products/926616388.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--deep-mahogany);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--deep-mahogany) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(78, 52, 46, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--wood-grain);
+            color: var(--deep-mahogany);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--warm-cedar);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--warm-cedar);
+            transform: translateY(-5px);
+            background-color: #fbf9f8;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--warm-cedar);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: var(--deep-mahogany);
+            color: var(--wood-grain);
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Woodcrafts</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--wood-grain);">The Sculpted Heritage of Caraga</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-tree me-2"></i>Sustainably Carved</span>
+                <h2 class="mb-4">Artistry in Every Grain</h2>
+                <p class="text-muted lh-lg">
+                    From the lush forests of <strong>Surigao</strong> and <strong>Agusan</strong>, local carvers transform resilient hardwoods into stunning masterpieces. These handicrafts are more than just items; they are a physical expression of Caraga's artistic soul, merging functional design with the raw beauty of natural timber.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-hammer feature-icon"></i>
+                            <h6>Craft</h6>
+                            <p class="small mb-0 text-muted">Precision Hand-Carving</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-couch feature-icon"></i>
+                            <h6>Utility</h6>
+                            <p class="small mb-0 text-muted">Decor & Furniture</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-scroll me-2 text-primary"></i>Product Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Sustainable Materials:</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Native Hardwood</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Reclaimed Timber</span>
+                        <span class="badge bg-secondary px-3 py-2 rounded-pill">Natural Varnish</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Artisan Qualities:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Unique Patterns:</strong> No two wood grains are ever the same.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Heirloom Quality:</strong> Built to last for generations.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Cultural Motifs:</strong> Inspired by indigenous Caraga designs.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: var(--wood-grain); border: 1px solid var(--warm-cedar);">
+                    <p class="small mb-0"><strong>Artisan Fact:</strong> Many of these crafts utilize aged wood from fallen trees, ensuring that the artistry respects and preserves the local forest ecosystem.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">The Sculptor's Archive</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://files01.pna.gov.ph/category-list/2025/11/17/tacloban---woodcraft.jpg" class="glightbox">
+                    <img src="https://files01.pna.gov.ph/category-list/2025/11/17/tacloban---woodcraft.jpg" class="gallery-img shadow" alt="Intricate Carvings">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://fameplus.com/uploads/articles/1724146466866_rnarts&craftsbanner.png" class="glightbox">
+                    <img src="https://fameplus.com/uploads/articles/1724146466866_rnarts&craftsbanner.png" class="gallery-img shadow" alt="Decorative Wood Art">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://mblogthumb-phinf.pstatic.net/MjAyNDAzMTVfNzMg/MDAxNzEwNDcxMDExNTY5.WSKAX6ETBHVgLQgHPrFyzixSdn6RicPTjTidgJIZCRkg.S-p8JVymf7FDiHScQ1ao9h5IP4bbB64iaTxl7A7y5tgg.JPEG/IMG%EF%BC%BF20240309%EF%BC%BF105243.jpg?type=w800" class="glightbox">
+                    <img src="https://mblogthumb-phinf.pstatic.net/MjAyNDAzMTVfNzMg/MDAxNzEwNDcxMDExNTY5.WSKAX6ETBHVgLQgHPrFyzixSdn6RicPTjTidgJIZCRkg.S-p8JVymf7FDiHScQ1ao9h5IP4bbB64iaTxl7A7y5tgg.JPEG/IMG%EF%BC%BF20240309%EF%BC%BF105243.jpg?type=w800" class="gallery-img shadow" alt="Wooden Accents">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">Caraga Woodcraft Collection</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

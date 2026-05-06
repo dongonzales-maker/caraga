@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kaliguan Festival | Cagwait's White Beach</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --ocean-wave: #2a9d8f;
+            --beach-sand: #e9c46a;
+            --deep-sea: #264653;
+            --foam-white: #f1faee;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--foam-white);
+            color: #2b2b2b;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--deep-sea);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(38, 70, 83, 0.4), rgba(38, 70, 83, 0.4)), 
+                        url('https://mindanews.com/wp-content/uploads/2022/06/26dance11-350x233.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid var(--ocean-wave);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--ocean-wave) !important;
+            font-weight: 700;
+        }
+
+        /* Main Content Card */
+        .main-card {
+            background: white;
+            border-radius: 25px;
+            padding: 45px;
+            margin-top: -100px;
+            box-shadow: 0 20px 50px rgba(42, 157, 143, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .fest-pill {
+            background: #e9f5f3;
+            color: var(--ocean-wave);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--ocean-wave);
+        }
+
+        /* Highlights */
+        .beach-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .beach-card:hover {
+            border-color: var(--beach-sand);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(233, 196, 106, 0.2);
+        }
+
+        .fest-icon {
+            font-size: 2.2rem;
+            color: var(--ocean-wave);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            filter: contrast(1.1);
+        }
+
+        footer {
+            background: var(--deep-sea);
+            color: var(--beach-sand);
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Kaliguan Festival</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--beach-sand);">A Tropical Thanksgiving at White Beach</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="fest-pill"><i class="fas fa-water me-2"></i>Beachside Celebration</span>
+                <h2 class="mb-4">The Joy of Water</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Kaliguan Festival</strong> is held annually in the scenic town of Cagwait, Surigao del Sur. Coined from the native word meaning "to have a bath," the festival is a grand manifestation of gratitude for the bountiful blessings received. It coincides with the <strong>Feast of St. John the Baptist</strong>, where the famous horseshoe-shaped shoreline becomes the stage for fluvial parades and high-spirited dancing.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: #f0faf9; border-left: 5px solid var(--ocean-wave);">
+                    <h6 class="fw-bold mb-2"><i class="fas fa-calendar-star me-2"></i>When: Every June 21 – 25</h6>
+                    <p class="small mb-0">Established in 1996, the festival has become one of the most awaited beach events in Mindanao, turning the "Little Waikiki of the Philippines" into a massive summer celebration.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Festival Experience</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="beach-card">
+                            <i class="fas fa-gem fest-icon"></i>
+                            <h6 class="fw-bold">Perlas ng Kaliguan</h6>
+                            <p class="small text-muted mb-0">The prestigious beauty pageant crowning the festival's queen under the stars by the sea.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="beach-card">
+                            <i class="fas fa-ship fest-icon"></i>
+                            <h6 class="fw-bold">Fluvial Parade</h6>
+                            <p class="small text-muted mb-0">A vibrant procession of decorated boats honoring St. John the Baptist along the cove.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="beach-card">
+                            <i class="fas fa-umbrella-beach fest-icon"></i>
+                            <h6 class="fw-bold">Sayaw sa Kaliguan</h6>
+                            <p class="small text-muted mb-0">A beach-wide dance competition featuring rhythmic movements that mirror the ocean waves.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="beach-card">
+                            <i class="fas fa-volleyball-ball fest-icon"></i>
+                            <h6 class="fw-bold">Sports & Games</h6>
+                            <p class="small text-muted mb-0">Beach volleyball, sand sculpting, and traditional Filipino games played on the fine white sand.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Moments from the Cove</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://www.hlimg.com/images/events/738X538/event_1538030392m1.jpg?w=400&dpr=2.6" class="glightbox">
+                    <img src="https://www.hlimg.com/images/events/738X538/event_1538030392m1.jpg?w=400&dpr=2.6" class="gallery-img shadow" alt="Beach Dancing">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://a4.pbase.com/o6/23/786923/1/104009080.z0zakrdR.IMG_2501.jpg" class="glightbox">
+                    <img src="https://a4.pbase.com/o6/23/786923/1/104009080.z0zakrdR.IMG_2501.jpg" class="gallery-img shadow" alt="Perlas ng Kaliguan">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://mindanews.com/wp-content/uploads/2022/06/26dance11-350x233.jpg" class="glightbox">
+                    <img src="https://mindanews.com/wp-content/uploads/2022/06/26dance11-350x233.jpg" class="gallery-img shadow" alt="Grand Opening">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">CAGWAIT MUNICIPAL TOURISM</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

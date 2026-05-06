@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Job Application Form</title>
+
+<style>
+
+:root{
+    --primary:#313133;
+    --dark:#333;
+    --light:#f4f4f4;
+    --white:#fff;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    margin:0;
+}
+
+
+header{
+    background: var(--primary);
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav > ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            justify-content: center;
+
+}
+
+nav > ul > li > a {
+            text-decoration: none;
+            color: rgb(121, 152, 219);
+}
+
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+}
+
+
+section{
+    background:white;
+    padding:20px;
+    margin-top:20px;
+    border-radius:8px;
+    border-left:15px solid var(--primary);
+}
+
+h2{
+    margin-top:0;
+}
+
+
+input[type=text],
+input[type=email],
+input[type=date],
+input[type=number],
+textarea,
+select{
+    width:100%;
+    padding:8px;
+    margin-top:7px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; 
+}
+
+.job-grid div {
+  padding: 6px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.job-grid input[type="checkbox"] {
+  margin-right: 9px;
+}
+
+
+button{
+    padding:12px;
+    border:none;
+    background:var(--primary);
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3d8b40;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    background:#ddd;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Online Job Application</h1>
+    <h4>Apply for your dream job today!</h4>
+    <nav>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Apply</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+
+    </nav>
+</header>
+
+<div class="container">
+
+<form>
+
+
+<section>
+  <h2>Select Job Position(s)</h2>
+
+  <div class="job-grid">
+    <div><input type="checkbox" id="job1"> Front-end Developer</div>
+    <div><input type="checkbox" id="job2"> Back-end Developer</div>
+    <div><input type="checkbox" id="job3"> Full Stack Developer</div>
+    <div><input type="checkbox" id="job4"> Web Designer</div>
+    <div><input type="checkbox" id="job5"> JavaScript Developer</div>
+    <div><input type="checkbox" id="job6"> PHP Developer</div>
+    <div><input type="checkbox" id="job7"> WordPress Developer</div>
+    <div><input type="checkbox" id="job8"> iOS Developer</div>
+    <div><input type="checkbox" id="job9"> Angular JS Developer</div>
+    <div><input type="checkbox" id="job10"> Java Programmer</div>
+    <div><input type="checkbox" id="job11"> Software Engineer</div>
+    <div><input type="checkbox" id="job12"> Application Developer</div>
+    <div><input type="checkbox" id="job13"> Mobile Developer</div>
+    <div><input type="checkbox" id="job14"> SQL Developer</div>
+    <div><input type="checkbox" id="job15"> Data Scientist</div>
+    <div><input type="checkbox" id="job16"> Database Administrator</div>
+    <div><input type="checkbox" id="job17"> IT Administrator</div>
+    <div><input type="checkbox" id="job18"> QA Engineer</div>
+    <div><input type="checkbox" id="job19"> Sales Representative</div>
+    <div><input type="checkbox" id="job20"> SEO Specialist</div>
+    <div><input type="checkbox" id="job21"> Project Coordinator</div>
+    <div><input type="checkbox" id="job22"> Project Manager</div>
+    <div><input type="checkbox" id="job23"> Web Consultant</div>
+    <div><input type="checkbox" id="job24"> Art Director</div>
+    <div><input type="checkbox" id="job25"> Client Relations Manager</div>
+    <div><input type="checkbox" id="job26"> Operations Manager</div>
+    <div><input type="checkbox" id="job27"> Site Reliability Engineer</div>
+  </div>
+
+</section>
+
+<!-- COVER LETTER -->
+
+<section>
+
+<h2>Cover Letter</h2>
+
+<textarea rows="10" placeholder="Write at least 600 words explaining your skills, experience, and motivation." required></textarea>
+
+</section>
+
+<!-- PERSONAL INFO -->
+<section>
+<h2>Personal Information</h2><br>
+
+<div>First Name*</div>
+<input type="text" placeholder="Enter First Name" required>
+
+<div>Middle Name*</div>
+<input type="text" placeholder="Enter Middle Name (Optional)">
+
+<div>Last Name*</div>
+<input type="text" placeholder="Enter Last Name" required>
+
+<div>Birthdate*</div>
+<input type="date" placeholder="Select Birthdate" required>
+
+<div>Gender*</div>
+<br>
+<input type="radio" name="gender" required> Male 
+<input type="radio" name="gender" required> Female
+<br><br>
+
+<div>Address*</div>
+<input type="text" placeholder="Enter Address" required>
+
+<div>City*</div>
+<input type="text" placeholder="Enter City" required>
+
+<div>Province*</div>
+<input type="text" placeholder="Enter Province" required>
+
+<div>ZIP Code*</div>
+<input type="number" placeholder="Enter ZIP Code" required>
+
+<div>Mobile Number*</div>
+<input type="text" placeholder="Enter Mobile Number" required>
+
+<div>Email Address*</div>
+<input type="email" placeholder="Enter Email Address" required>
+
+<div>Nationality*</div>
+<input type="text" placeholder="Enter Nationality" required>
+</section>
+
+<!-- EDUCATION -->
+<section>
+<h2>Education Background</h2><br>
+
+<div>Primary School*</div>
+<input type="text" placeholder="Enter Primary School" required>
+
+<div>Secondary School*</div>
+<input type="text" placeholder="Enter Secondary School" required>
+
+<div>Senior High School*</div>
+<input type="text" placeholder="Enter Senior High School" required>
+
+<div>Tertiary Education*</div>
+<input type="text" placeholder="Enter Tertiary Education" required>
+
+<div>School Address*</div>
+<input type="text" placeholder="Enter School Address" required>
+
+<div>Years Attended*</div>
+<input type="text" placeholder="Enter Years Attended" required>
+
+<div>Awards*</div>
+<textarea rows="3" placeholder="Enter Awards (Optional)"></textarea>
+</section>
+
+<!-- TECHNICAL SKILLS -->
+
+<section>
+
+<h2>Technical Skills</h2>
+
+<input type="text" placeholder="Skill 1">
+<input type="text" placeholder="Skill 2">
+<input type="text" placeholder="Skill 3">
+<input type="text" placeholder="Skill 4">
+<input type="text" placeholder="Skill 5">
+
+</section>
+
+<!-- LANGUAGES -->
+
+<section>
+
+<h2>Languages</h2>
+
+<input type="text" placeholder="Language 1">
+<input type="text" placeholder="Language 2">
+<input type="text" placeholder="Language 3">
+
+</section>
+
+<!-- EMPLOYMENT -->
+<section>
+<h2>Employment History</h2><br>
+
+<div>Company Name*</div>
+<input type="text" placeholder="Enter Company Name">
+
+<div>Company Address*</div>
+<input type="text" placeholder="Enter Company Address">
+
+<div>Years of Service*</div>
+<input type="text" placeholder="Enter Years of Service">
+
+<div>Position*</div>
+<input type="text" placeholder="Enter Position">
+
+<div>Responsibilities*</div>
+<textarea rows="4" placeholder="Enter Responsibilities"></textarea>
+
+<div>Awards*</div>
+<textarea rows="3" placeholder="Enter Awards (Optional)"></textarea>
+</section>
+
+<!-- REFERENCES -->
+<section>
+<h2>Character References</h2><br>
+
+<div>Name*</div>
+<input type="text" placeholder="Enter Name">
+
+<div>Position*</div>
+<input type="text" placeholder="Enter Position">
+
+<div>Mobile Number*</div>
+<input type="text" placeholder="Enter Mobile Number">
+
+<div>Email Address*</div>
+<input type="email" placeholder="Enter Email Address">
+</section>
+
+<!-- RESUME -->
+<section>
+<h2>Upload Resume</h2><br>
+
+<input type="file" id="fileUpload" name="fileUpload" accept="image/*" required>
+</section>
+
+<section> 
+    <button type="submit">Submit Application</button> 
+</section> 
+</form> 
+</div>
+
+<footer>
+    &copy; 2026 Job Application Portal. All rights reserved.
+</footer> 
+
+</body> 
+</html>

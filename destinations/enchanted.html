@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Enchanted River | Surigao del Sur</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --enchanted-blue: #0056b3;
+            --deep-sapphire: #002d5a;
+            --jungle-emerald: #064e3b;
+            --water-glow: #e0f2fe;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f9ff;
+            color: #1e293b;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--deep-sapphire);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0, 45, 90, 0.4), rgba(0, 45, 90, 0.4)), 
+                        url('https://upload.wikimedia.org/wikipedia/commons/0/00/Hinatuan_enchanted_river.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--enchanted-blue);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--enchanted-blue) !important;
+            font-weight: 700;
+        }
+
+        /* Card Layout */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 20px 40px rgba(0, 86, 179, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--water-glow);
+            color: var(--enchanted-blue);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--enchanted-blue);
+        }
+
+        /* Best Time Icons */
+        .schedule-box {
+            background: #fff;
+            border: 1px solid #e0f2f1;
+            padding: 20px;
+            border-radius: 15px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .schedule-box:hover {
+            border-color: var(--enchanted-blue);
+            transform: translateY(-5px);
+            background-color: #fdfdfd;
+        }
+
+        .icon-circle {
+            width: 45px;
+            height: 45px;
+            background: var(--enchanted-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 86, 179, 0.2);
+        }
+
+        footer {
+            background: var(--deep-sapphire);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Enchanted River</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: #60a5fa;">The Sapphire Soul of Hinatuan</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-magic me-2"></i>Mystical Wonder</span>
+                <h2 class="mb-4">Where Legend Meets the Sea</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Hinatuan Enchanted River</strong> is a short-length tidal river that flows directly into the Pacific Ocean. Its mesmerizing deep blue color and the mystery of its bottomless appearance have sparked local legends for generations. Surrounded by a limestone forest, the river is famous for its daily <strong>"Hymn of Hinatuan,"</strong> a musical cue that signals the unique fish-feeding ceremony.
+                </p>
+                
+                <div class="row g-3 mt-3">
+                    <div class="col-md-6">
+                        <div class="p-3 rounded-4 border">
+                            <h6 class="fw-bold mb-1"><i class="fas fa-map-pin text-danger me-2"></i>Location</h6>
+                            <p class="small text-muted mb-0">Hinatuan, Surigao del Sur</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="p-3 rounded-4 border">
+                            <h6 class="fw-bold mb-1"><i class="fas fa-swimmer text-primary me-2"></i>Main Draw</h6>
+                            <p class="small text-muted mb-0">Deep Blue Saltwater Springs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Plan Your Visit</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="schedule-box">
+                            <div class="icon-circle"><i class="fas fa-sun"></i></div>
+                            <h6 class="fw-bold">Golden Window</h6>
+                            <p class="small text-muted mb-0">March – May. The sun hits the water at the perfect angle for vibrant blue photos.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="schedule-box">
+                            <div class="icon-circle"><i class="fas fa-music"></i></div>
+                            <h6 class="fw-bold">Ritual Time</h6>
+                            <p class="small text-muted mb-0">12:00 PM Sharp. Don't miss the fish feeding ceremony when the music plays.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="schedule-box">
+                            <div class="icon-circle"><i class="fas fa-clock"></i></div>
+                            <h6 class="fw-bold">Early Bird</h6>
+                            <p class="small text-muted mb-0">Arrival by 8:00 AM is recommended to experience the river's calm before crowds.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="schedule-box">
+                            <div class="icon-circle"><i class="fas fa-umbrella"></i></div>
+                            <h6 class="fw-bold">Monsoon Note</h6>
+                            <p class="small text-muted mb-0">June – Nov. Heavy rains can stir sediment, affecting the crystal-clear visibility.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Mystical Blue Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkKhHS1d5urOOc_uUvPk9eSrd9FKqJMAsp-g&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkKhHS1d5urOOc_uUvPk9eSrd9FKqJMAsp-g&s" class="gallery-img shadow" alt="Crystal Clear Waters">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.rappler.com/tachyon/2024/01/enchanted-river-opens-2023-2-scaled.jpg" class="glightbox">
+                    <img src="https://www.rappler.com/tachyon/2024/01/enchanted-river-opens-2023-2-scaled.jpg" class="gallery-img shadow" alt="Enchanted River Entrance">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://res.cloudinary.com/jerrick/image/upload/v1717614090/6660b60a3a03c7001d645c1c.jpg" class="glightbox">
+                    <img src="https://res.cloudinary.com/jerrick/image/upload/v1717614090/6660b60a3a03c7001d645c1c.jpg" class="gallery-img shadow" alt="Forest Reflection">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">SURIGAO DEL SUR HERITAGE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

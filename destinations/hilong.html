@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mount Hilong-Hilong | Caraga's Highest Peak</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --peak-forest: #1b3022;
+            --slate-mist: #475569;
+            --moss-green: #3d5a45;
+            --cloud-bg: #f1f5f9;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cloud-bg);
+            color: #1e293b;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--peak-forest);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(27, 48, 34, 0.6), rgba(27, 48, 34, 0.6)), 
+                        url('https://www.vigattintourism.com/assets/article_main_photos/optimize/1341998776ZVxYfwY4.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--peak-forest);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--peak-forest) !important;
+            font-weight: 700;
+        }
+
+        /* Main Content Card */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 20px 40px rgba(27, 48, 34, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: #dcfce7;
+            color: var(--peak-forest);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--moss-green);
+        }
+
+        /* Hike Detail Boxes */
+        .hike-stat {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 15px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .hike-stat:hover {
+            border-color: var(--moss-green);
+            transform: scale(1.02);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+        }
+
+        .icon-accent {
+            font-size: 1.8rem;
+            color: var(--moss-green);
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            filter: contrast(1.1) brightness(0.9);
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background: var(--peak-forest);
+            color: #ecfdf5;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Mt. Hilong-Hilong</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: #6ee7b7;">Roof of the Caraga Region</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-mountain me-2"></i>Major Climb</span>
+                <h2 class="mb-4">Challenge the Great Heights</h2>
+                <p class="text-muted lh-lg">
+                    Standing at <strong>2,012 meters</strong> above sea level, Mount Hilong-Hilong is the highest point in Agusan del Norte and the entire Caraga Region. This mountain is a biodiversirty hotspot, serving as a sanctuary for the Philippine Eagle and hundreds of rare flora species. For the serious mountaineer, its trails offer a grueling but spiritual journey through ancient mossy forests and jagged ridges.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: #f8fafc; border: 1px dashed var(--slate-mist);">
+                    <h6 class="fw-bold"><i class="fas fa-map-marker-alt text-danger me-2"></i>Remedios T. Romualdez, Agusan del Norte</h6>
+                    <p class="small mb-0 text-muted">A permit and a seasoned local guide are strictly required for this expedition due to the complexity of the terrain and its status as a protected area.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Expedition Timeline</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="hike-stat">
+                            <i class="fas fa-sun icon-accent"></i>
+                            <h6 class="fw-bold">Dry Summit</h6>
+                            <p class="small text-muted mb-0">March – May. Best window for stable weather and clear sea-of-clouds views.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="hike-stat">
+                            <i class="fas fa-thermometer-half icon-accent"></i>
+                            <h6 class="fw-bold">Comfort Climbs</h6>
+                            <p class="small text-muted mb-0">Dec – Feb. Cooler temperatures reduce fatigue during the steep ascent.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="hike-stat">
+                            <i class="fas fa-cloud-rain icon-accent"></i>
+                            <h6 class="fw-bold">Technical Warning</h6>
+                            <p class="small text-muted mb-0">June – Nov. Monsoon rains make river crossings dangerous and trails slippery.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="hike-stat">
+                            <i class="fas fa-campground icon-accent"></i>
+                            <h6 class="fw-bold">Duration</h6>
+                            <p class="small text-muted mb-0">Typically a 3-4 day expedition depending on the chosen trail and pace.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Summit & Sanctuary Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://i.ytimg.com/vi/qG5iHXMQlHs/maxresdefault.jpg" class="glightbox">
+                    <img src="https://i.ytimg.com/vi/qG5iHXMQlHs/maxresdefault.jpg" class="gallery-img shadow" alt="Mountain View">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.vigattintourism.com/assets/article_main_photos/optimize/1341998776ZVxYfwY4.jpg" class="glightbox">
+                    <img src="https://www.vigattintourism.com/assets/article_main_photos/optimize/1341998776ZVxYfwY4.jpg" class="gallery-img shadow" alt="Hilong-Hilong Peak">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.pinoymountaineer.com/wp-content/uploads/2016/01/IMG_3266.jpg" class="glightbox">
+                    <img src="https://www.pinoymountaineer.com/wp-content/uploads/2016/01/IMG_3266.jpg" class="gallery-img shadow" alt="Mossy Forest Trail">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">AGUSAN DEL NORTE ADVENTURE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

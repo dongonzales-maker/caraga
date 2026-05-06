@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tablea | Caraga Cacao Heritage</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --cocoa-dark: #3e2723;
+            --cocoa-rich: #5d4037;
+            --espresso: #21130d;
+            --cream-bg: #fffbf2;
+            --accent-warm: #d7ccc8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cream-bg);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--cocoa-dark);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(33, 19, 13, 0.7), rgba(33, 19, 13, 0.7)), 
+                        url('https://thehouseofgoodies.com/cdn/shop/files/tablea_1d3e6f4d-c61a-422e-82e1-e6a594955a18_484x.jpg?v=1684397064');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--cocoa-dark);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--cocoa-dark) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(62, 39, 35, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--accent-warm);
+            color: var(--espresso);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--cocoa-rich);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--cocoa-rich);
+            transform: translateY(-5px);
+            background-color: #faf7f6;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--cocoa-rich);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(62, 39, 35, 0.2);
+        }
+
+        footer {
+            background: var(--espresso);
+            color: var(--accent-warm);
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Tablea</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--accent-warm);">Traditional Filipino Artisan Chocolate</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-mug-hot me-2"></i>Pure Cacao Heritage</span>
+                <h2 class="mb-4">The Dark Soul of Filipino Breakfast</h2>
+                <p class="text-muted lh-lg">
+                    <strong>Tablea</strong> is the purest form of chocolate found in the Philippines. In the fertile cacao farms of Agusan and Surigao, beans are fermented, roasted, and ground into a rich paste before being molded into these iconic tablets. Unlike commercial chocolate, Tablea retains the full, intense aroma and healthy oils of the cacao bean.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-seedling feature-icon"></i>
+                            <h6>Farms</h6>
+                            <p class="small mb-0 text-muted">Agusan & Surigao</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-history feature-icon"></i>
+                            <h6>Legacy</h6>
+                            <p class="small mb-0 text-muted">Spanish-Era Origins</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-mortar-pestle me-2 text-primary"></i>Product Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Ingredients:</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-dark px-3 py-2 rounded-pill">100% Roasted Cacao Beans</span>
+                        <span class="badge bg-dark px-3 py-2 rounded-pill">Zero Additives</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Authentic Features:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Natural Antioxidants:</strong> Packed with pure cacao benefits.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Rich Texture:</strong> Dissolves into a thick, gritty, and bold beverage.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Versatile:</strong> Ideal for hot tsokolate, champorado, or baking.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: #fdf5e6; border: 1px solid var(--cocoa-rich);">
+                    <p class="small mb-0"><strong>Preparation Tip:</strong> For the best results, use a <em>Batirol</em> (traditional wooden frother) to create a frothy, velvety top on your hot chocolate.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">From Bean to Cup</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://pilipinasrecipes.com/wp-content/uploads/2017/03/Tablea-Tsokolate-Recipe.jpg" class="glightbox">
+                    <img src="https://pilipinasrecipes.com/wp-content/uploads/2017/03/Tablea-Tsokolate-Recipe.jpg" class="gallery-img shadow" alt="Hot Tsokolate">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://ph-test-11.slatic.net/p/89854b74c053bcb68907bd6c7764da0e.png" class="glightbox">
+                    <img src="https://ph-test-11.slatic.net/p/89854b74c053bcb68907bd6c7764da0e.png" class="gallery-img shadow" alt="Cacao Beans">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.simpol.ph/wp-content/uploads/2025/06/tablea-10-600x600.jpg" class="glightbox">
+                    <img src="https://www.simpol.ph/wp-content/uploads/2025/06/tablea-10-600x600.jpg" class="gallery-img shadow" alt="Tablea Preparation">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">CARAGA CACAO ARCHIVE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

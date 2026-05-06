@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Butuan Gold Crafts | Pre-colonial Heritage</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --royal-black: #1a1a1a;
+            --deep-gold: #c5a059;
+            --light-gold: #f4e4bc;
+            --museum-bg: #f9f9f7;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--museum-bg);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--royal-black);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.pexels.com/photos/20610669/pexels-photo-20610669.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--deep-gold);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--royal-black) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: var(--light-gold);
+            color: #7d6608;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--deep-gold);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--deep-gold);
+            transform: translateY(-5px);
+            background-color: #fffdf9;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--deep-gold);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: var(--royal-black);
+            color: var(--deep-gold);
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Butuan Gold</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--deep-gold);">Treasures of an Ancient Civilization</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-gem me-2"></i>Pre-Colonial Artistry</span>
+                <h2 class="mb-4">The Legacy of Agusan</h2>
+                <p class="text-muted lh-lg">
+                    Inspired by the legendary archaeological finds in Butuan City, these gold-inspired crafts celebrate the sophisticated metalworking of early Filipinos. From intricate jewelry to ritualistic pieces, these designs honor the "Kingdom of Butuan" and its historical standing as a center of trade and wealth long before colonial arrival.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-university feature-icon"></i>
+                            <h6>Historical</h6>
+                            <p class="small mb-0 text-muted">Kingdom of Butuan</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-crown feature-icon"></i>
+                            <h6>Symbolism</h6>
+                            <p class="small mb-0 text-muted">Wealth & Royalty</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-scroll me-2 text-primary"></i>Craft Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Core Materials:</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-dark px-3 py-2 rounded-pill">High-Karat Gold</span>
+                        <span class="badge bg-dark px-3 py-2 rounded-pill">Precious Alloys</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Craftsmanship Features:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> <strong>Ancient Techniques:</strong> Inspired by traditional filigree and granulations.</li>
+                        <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> <strong>Archaeological Fidelity:</strong> Based on the "Surigao Treasure" artifacts.</li>
+                        <li class="mb-2"><i class="fas fa-check text-warning me-2"></i> <strong>Museum Grade:</strong> Crafted for high-end cultural display and jewelry.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: var(--light-gold); border: 1px solid var(--deep-gold);">
+                    <p class="small mb-0"><strong>Cultural Note:</strong> The Butuan gold artifacts prove that pre-colonial Filipinos had a flourishing economy and advanced technological skills in metallurgy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Artifact Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://media.sciencephoto.com/e9/00/00/52/e9000052-800px-wm.jpg" class="glightbox">
+                    <img src="https://media.sciencephoto.com/e9/00/00/52/e9000052-800px-wm.jpg" class="gallery-img shadow" alt="Ancient Gold Finials">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://manilenya222.wordpress.com/wp-content/uploads/2015/08/upsvita.jpg" class="glightbox">
+                    <img src="https://manilenya222.wordpress.com/wp-content/uploads/2015/08/upsvita.jpg" class="gallery-img shadow" alt="Butuan Ornaments">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://static01.nyt.com/images/2015/09/25/arts/25GOLDJP2/25GOLDJP2-superJumbo.jpg?quality=90&auto=webp" class="glightbox">
+                    <img src="https://static01.nyt.com/images/2015/09/25/arts/25GOLDJP2/25GOLDJP2-superJumbo.jpg?quality=90&auto=webp" class="gallery-img shadow" alt="Golden Sashes">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">BUTUAN GOLD ARCHIVE</h4>
+        <p class="mb-0 small opacity-75">Curated by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

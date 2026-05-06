@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Siargao Island | Surfing Capital of the Philippines</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --surf-blue: #0284c7;
+            --coral-glow: #fb7185;
+            --palm-shadow: #064e3b;
+            --island-bg: #f0f9ff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--island-bg);
+            color: #1e293b;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--palm-shadow);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 65vh;
+            background: linear-gradient(rgba(2, 132, 199, 0.4), rgba(6, 78, 59, 0.5)), 
+                        url('https://www.vacationhive.com/images/hives/8/8-siargao-island-banner-2022.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(8px);
+            border-bottom: 3px solid var(--surf-blue);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--surf-blue) !important;
+            font-weight: 700;
+        }
+
+        /* Main Content Card */
+        .main-card {
+            background: white;
+            border-radius: 30px;
+            padding: 45px;
+            margin-top: -120px;
+            box-shadow: 0 25px 50px rgba(2, 132, 199, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: #e0f2fe;
+            color: var(--surf-blue);
+            padding: 10px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--surf-blue);
+        }
+
+        /* Season Grid */
+        .season-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .season-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--coral-glow);
+            box-shadow: 0 15px 30px rgba(251, 113, 133, 0.15);
+        }
+
+        .season-icon {
+            font-size: 2rem;
+            color: var(--coral-glow);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03) rotate(1deg);
+            filter: saturate(1.3);
+        }
+
+        footer {
+            background: var(--palm-shadow);
+            color: #d1fae5;
+            padding: 50px 0;
+        }
+
+        .location-tag {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 15px;
+            border-left: 4px solid var(--surf-blue);
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Siargao</h1>
+        <p class="lead text-uppercase tracking-widest" style="letter-spacing: 5px; color: #bae6fd;">Live the Island Dream</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-water me-2"></i>Premier Destination</span>
+                <h2 class="mb-4">The Pulse of Surfing</h2>
+                <p class="text-muted lh-lg">
+                    Siargao is not just an island; it’s a culture. Home to the legendary <strong>Cloud 9</strong>, it has evolved from a secret surfer’s sanctuary into a world-class destination. Beyond the barrel waves, discover a labyrinth of coconut forests, secret lagoons like <strong>Sugba</strong>, and the raw beauty of its tidal pools. Whether you’re here for the swell or the soul-searching, Siargao captivates like nowhere else.
+                </p>
+                
+                <div class="location-tag mt-4">
+                    <h6 class="fw-bold mb-2"><i class="fas fa-map-marker-alt text-danger me-2"></i>Surigao del Norte, Region XIII</h6>
+                    <p class="small mb-0">The island is accessible via direct flights to Sayak Airport (IAO) or by ferry from Surigao City.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Choosing Your Season</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="season-card">
+                            <i class="fas fa-sun season-icon"></i>
+                            <h6 class="fw-bold">Island Hopping</h6>
+                            <p class="small text-muted mb-0">March – May. Glassy waters and vibrant sunshine. Best for Naked & Daku Island.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="season-card">
+                            <i class="fas fa-bolt season-icon"></i>
+                            <h6 class="fw-bold">The Big Swell</h6>
+                            <p class="small text-muted mb-0">August – Nov. Surf peak. Home to international competitions at Cloud 9.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="season-card">
+                            <i class="fas fa-leaf season-icon"></i>
+                            <h6 class="fw-bold">Quiet Retreat</h6>
+                            <p class="small text-muted mb-0">Dec – Feb. Cooler days and a peaceful, less crowded atmosphere.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="season-card">
+                            <i class="fas fa-cloud-rain season-icon"></i>
+                            <h6 class="fw-bold">Tropical Rain</h6>
+                            <p class="small text-muted mb-0">June – July. Occasional rains bring out the lush emerald greens of the palms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Siargao Snapshots</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://butuan.ph/wp/wp-content/uploads/2025/04/Guiwan-Beach.jpg" class="glightbox">
+                    <img src="https://butuan.ph/wp/wp-content/uploads/2025/04/Guiwan-Beach.jpg" class="gallery-img shadow" alt="Guiwan Beach">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.vacationhive.com/images/hives/8/8-siargao-island-banner-2022.jpg" class="glightbox">
+                    <img src="https://www.vacationhive.com/images/hives/8/8-siargao-island-banner-2022.jpg" class="gallery-img shadow" alt="Surf Vibes">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://media.digitalnomads.world/wp-content/uploads/2021/01/20120637/siargao-digital-nomads.jpg" class="glightbox">
+                    <img src="https://media.digitalnomads.world/wp-content/uploads/2021/01/20120637/siargao-digital-nomads.jpg" class="gallery-img shadow" alt="Nomad Life">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 3px;">SIARGAO HERITAGE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

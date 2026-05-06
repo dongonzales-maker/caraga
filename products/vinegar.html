@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nipa Palm Vinegar | Coastal Caraga Ferments</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --mangrove-green: #2e4d32;
+            --vinegar-gold: #c5a059;
+            --swamp-mist: #f4f7f4;
+            --earth-brown: #4b3621;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--swamp-mist);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--mangrove-green);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(46, 77, 50, 0.7), rgba(46, 77, 50, 0.7)), 
+                        url('https://tse4.mm.bing.net/th/id/OIP.A5muUu6asKwcMfDLDlkklQHaJg?r=0&rs=1&pid=ImgDetMain&o=7&rm=3');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--mangrove-green);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--mangrove-green) !important;
+            font-weight: 700;
+        }
+
+        /* Product Content */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: #e8f5e9;
+            color: var(--mangrove-green);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--mangrove-green);
+        }
+
+        /* Feature Icons */
+        .feature-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            background: #fff;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--vinegar-gold);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: var(--vinegar-gold);
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-container {
+            padding: 80px 0;
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: var(--mangrove-green);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-2 fw-bold text-white mb-0">Nipa Vinegar</h1>
+        <p class="lead text-uppercase tracking-widest">Natural Fermentation from the Coastal Wilds</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-flask me-2"></i>Live Probiotic Ferment</span>
+                <h2 class="mb-4">The Golden Sap of Caraga</h2>
+                <p class="text-muted lh-lg">
+                    Harvested from the flower stalks of the <em>Nypa fruticans</em> palm in the brackish swamplands of Caraga, this vinegar is a masterpiece of patient craftsmanship. Unlike industrial vinegars, <strong>Nipa Palm Vinegar</strong> undergoes a months-long natural fermentation process, resulting in a complex, sharp sourness with subtle earthy undertones.
+                </p>
+                
+                <div class="row g-3 mt-4">
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-seedling feature-icon"></i>
+                            <h6>Source</h6>
+                            <p class="small mb-0 text-muted">Wild Nipa Palms</p>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="feature-box">
+                            <i class="fas fa-blender feature-icon"></i>
+                            <h6>Best Use</h6>
+                            <p class="small mb-0 text-muted">Sawsawan & Paksiw</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold"><i class="fas fa-clipboard-list me-2 text-primary"></i>Product Details</h3>
+                
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Ingredients:</p>
+                    <div class="d-flex gap-2">
+                        <span class="badge bg-success px-3 py-2 rounded-pill">100% Nipa Palm Sap</span>
+                        <span class="badge bg-success px-3 py-2 rounded-pill">Time (Aging)</span>
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <p class="fw-bold mb-2">Artisan Features:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Non-Synthetic:</strong> No acetic acid additives; purely organic.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Cloudy Appearance:</strong> Contains the "Mother" of vinegar.</li>
+                        <li class="mb-2"><i class="fas fa-check text-success me-2"></i> <strong>Coastal Heritage:</strong> A primary livelihood for river-based communities.</li>
+                    </ul>
+                </div>
+
+                <div class="p-3 rounded-4" style="background: #f1f8e9; border: 1px dashed var(--mangrove-green);">
+                    <p class="small mb-0"><strong>Kitchen Tip:</strong> It’s the essential ingredient for the perfect "Kinilaw" (Filipino Ceviche), as its acidity "cooks" the fish while adding a unique depth of flavor.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Coastal Fermentation Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://tse4.mm.bing.net/th/id/OIP.EaDuiYhCPedQB1MSnhK6zQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="glightbox">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.EaDuiYhCPedQB1MSnhK6zQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="gallery-img shadow" alt="Bottled Vinegar">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://tse1.mm.bing.net/th/id/OIP.n5p5Rw45iBvR0P5C8p70eQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="glightbox">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.n5p5Rw45iBvR0P5C8p70eQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="gallery-img shadow" alt="Traditional Fermentation Jars">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.shutterstock.com/image-photo/nypa-fruticans-commonly-known-nipa-260nw-1831701556.jpg" class="glightbox">
+                    <img src="https://www.shutterstock.com/image-photo/nypa-fruticans-commonly-known-nipa-260nw-1831701556.jpg" class="gallery-img shadow" alt="Nipa Palm Tree">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">Caraga Coastal Bounty</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

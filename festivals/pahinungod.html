@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pahinungod Festival | Carrascal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --iron-orange: #d9480f;
+            --forest-green: #2b4225;
+            --earth-tan: #fdf5e6;
+            --noble-gold: #c5a059;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--earth-tan);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--forest-green);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(43, 66, 37, 0.5), rgba(43, 66, 37, 0.5)), 
+                        url('https://scontent.fmnl17-7.fna.fbcdn.net/v/t39.30808-6/484013844_1071056118387096_4595678554066967683_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=13d280&_nc_ohc=NQBuHCAJrigQ7kNvwF6SQ_o&_nc_oc=Adp7fo09EyRLZKP_f7zkAaB0ozUF1QlBra1ODgQ1-sYBsZxzYzyarskDn8agLxA8otI&_nc_zt=23&_nc_ht=scontent.fmnl17-7.fna&_nc_gid=OdP4vElbbH1o2z6QFdN2Rg&_nc_ss=7b289&oh=00_Af4yTYRI8DfYA7Y-7xRLZn99cmF8ZjWaq42UfuTLBwWk4g&oe=69FFEDE7');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid var(--iron-orange);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--iron-orange) !important;
+            font-weight: 700;
+        }
+
+        /* Main Content Card */
+        .main-card {
+            background: white;
+            border-radius: 25px;
+            padding: 45px;
+            margin-top: -100px;
+            box-shadow: 0 20px 50px rgba(43, 66, 37, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .devotion-pill {
+            background: #fff4e6;
+            color: var(--iron-orange);
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--iron-orange);
+            text-transform: uppercase;
+        }
+
+        /* Experience Boxes */
+        .feature-box {
+            background: #fff;
+            border: 1px solid #e9ecef;
+            padding: 25px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .feature-box:hover {
+            border-color: var(--noble-gold);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(197, 160, 89, 0.2);
+        }
+
+        .fest-icon {
+            font-size: 2.2rem;
+            color: var(--iron-orange);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            filter: saturate(1.3);
+        }
+
+        footer {
+            background: var(--forest-green);
+            color: var(--earth-tan);
+            padding: 50px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Pahinungod</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--noble-gold);">Offering of Love and Faith</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="devotion-pill"><i class="fas fa-hand-holding-heart me-2"></i>A Sacred Offering</span>
+                <h2 class="mb-4">Devotion in Carrascal</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Pahinungod Festival</strong> is a religious and cultural celebration in Carrascal, Surigao del Sur, held every <strong>July 16th</strong>. The term "Pahinungod" means "to offer" or "to dedicate," reflecting the community's deep devotion to their patroness, <strong>Our Lady of Mount Carmel</strong>.
+                </p>
+                <p class="text-muted lh-lg">
+                    While the festival is deeply spiritual, it also celebrates the town's abundance. Dancers often incorporate elements representing the town’s primary livelihoods—agriculture and the rich mineral deposits of its red-earth mountains—blending the sacred with the everyday life of the Carrascalnons.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: #fff8f0; border-left: 5px solid var(--noble-gold);">
+                    <h6 class="fw-bold mb-1"><i class="fas fa-church text-danger me-2"></i>Feast of Our Lady of Mt. Carmel</h6>
+                    <p class="small mb-0 text-dark">The celebration features a grand Fluvial Procession where the image of the Virgin Mary is carried across the Carrascal coastline followed by vibrant street theater.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Festival Highlights</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="feature-box">
+                            <i class="fas fa-anchor fest-icon"></i>
+                            <h6 class="fw-bold">Fluvial Parade</h6>
+                            <p class="small text-muted mb-0">Experience the colorful maritime procession across the pristine waters of Carrascal Bay.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box">
+                            <i class="fas fa-users fest-icon"></i>
+                            <h6 class="fw-bold">Indak-Indak</h6>
+                            <p class="small text-muted mb-0">High-energy street dancing that tells stories of ancestral faith and the town's agricultural roots.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box">
+                            <i class="fas fa-gem fest-icon"></i>
+                            <h6 class="fw-bold">Mineral Expo</h6>
+                            <p class="small text-muted mb-0">Showcasing the unique geology of Carrascal, often called the "Red Land" for its nickel-rich soil.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="feature-box">
+                            <i class="fas fa-pepper-hot fest-icon"></i>
+                            <h6 class="fw-bold">Local Gastronomy</h6>
+                            <p class="small text-muted mb-0">Enjoy fresh seafood banquets and traditional delicacies prepared specifically for the feast day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Visions of Pahinungod</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFzZSWAFMveiLvEdejTB0nc72P82oJzvxXjw&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFzZSWAFMveiLvEdejTB0nc72P82oJzvxXjw&s" class="gallery-img shadow" alt="Street Showdown">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7I--odL9kNZ_wl-2bQTR4Jks_iNEeQFIE-g&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7I--odL9kNZ_wl-2bQTR4Jks_iNEeQFIE-g&s" class="gallery-img shadow" alt="Cultural Ritual">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQqK91rMpcI-tuWh96DW8UVNTFvw0UBErHYA&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQqK91rMpcI-tuWh96DW8UVNTFvw0UBErHYA&s" class="gallery-img shadow" alt="Festive Colors">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">CARRASCAL CULTURAL HERITAGE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Naliyagan Festival | Agusan del Sur</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --naliyagan-red: #a4161a;
+            --marsh-green: #2d6a4f;
+            --bark-brown: #432818;
+            --native-cream: #fdfaf5;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--native-cream);
+            color: #2d2d2d;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--bark-brown);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(67, 40, 24, 0.5), rgba(67, 40, 24, 0.5)), 
+                        url('https://mindanews.com/wp-content/uploads/2024/06/12naliyagan-copy.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid var(--naliyagan-red);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--naliyagan-red) !important;
+            font-weight: 700;
+        }
+
+        /* Main Card */
+        .main-card {
+            background: white;
+            border-radius: 25px;
+            padding: 45px;
+            margin-top: -100px;
+            box-shadow: 0 20px 50px rgba(67, 40, 24, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .fest-info-pill {
+            background: #ffe3e3;
+            color: var(--naliyagan-red);
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--naliyagan-red);
+        }
+
+        /* Feature Boxes */
+        .culture-box {
+            background: #fff;
+            border: 1px solid #f0e6d2;
+            padding: 25px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--marsh-green);
+        }
+
+        .culture-box:hover {
+            border-left-color: var(--naliyagan-red);
+            transform: scale(1.03);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .culture-icon {
+            font-size: 2rem;
+            color: var(--bark-brown);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            filter: sepia(0.3) contrast(1.1);
+            transform: translateY(-5px);
+        }
+
+        footer {
+            background: var(--bark-brown);
+            color: var(--native-cream);
+            padding: 50px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Naliyagan</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: #fca311;">The Beloved Celebration</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="fest-info-pill"><i class="fas fa-heart me-2"></i>"The Chosen One"</span>
+                <h2 class="mb-4">Heart of the Manobo</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Naliyagan Festival</strong> is the premier cultural and foundation anniversary celebration of Agusan del Sur. Derived from the Manobo word meaning <em>"the chosen one"</em> or <em>"the most loved,"</em> this festival is a month-long tribute to the province's indigenous tribes—the Manobo, Higaonon, and Banwaon.
+                </p>
+                <p class="text-muted lh-lg">
+                    Held every <strong>June</strong>, the festival showcases the vibrant "Naliyagan" dance, a ritual of courtship and celebration. It serves as a bridge between the province's ancestral past and its modern progress, centered around the provincial capitol in Prosperidad.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: #fdf2f2; border-left: 5px solid var(--naliyagan-red);">
+                    <h6 class="fw-bold mb-1"><i class="fas fa-calendar-check text-danger me-2"></i>Peak Week: June 12 – 17</h6>
+                    <p class="small mb-0">The festivities culminate in a massive street dancing competition and tribal rituals that draw people from all across the Agusan Marsh region.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Festival Highlights</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="culture-box">
+                            <i class="fas fa-leaf culture-icon"></i>
+                            <h6 class="fw-bold">Bae Naliyagan</h6>
+                            <p class="small text-muted mb-0">The prestigious search for the festival queen who embodies the beauty and wisdom of Agusan del Sur.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="culture-box">
+                            <i class="fas fa-campground culture-icon"></i>
+                            <h6 class="fw-bold">Tribal Village</h6>
+                            <p class="small text-muted mb-0">Explore traditional Lumad houses and witness actual weaving and bead-making demonstrations.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="culture-box">
+                            <i class="fas fa-seedling culture-icon"></i>
+                            <h6 class="fw-bold">Agro-Industrial Fair</h6>
+                            <p class="small text-muted mb-0">Showcasing the giant products of the marshlands, from organic rice to exotic tropical fruits.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="culture-box">
+                            <i class="fas fa-music culture-icon"></i>
+                            <h6 class="fw-bold">Lumbay Ritwal</h6>
+                            <p class="small text-muted mb-0">Solemn Manobo rituals performed to seek blessings from the spirits of the Agusan River.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Agusan Cultural Gallery</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://mindanews.com/wp-content/uploads/2022/06/09naliyagan_web.jpg" class="glightbox">
+                    <img src="https://mindanews.com/wp-content/uploads/2022/06/09naliyagan_web.jpg" class="gallery-img shadow" alt="Street Dancers">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyGlEWmfHfXPJ4YuUXutzsdyWO7TDHDhVziw&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyGlEWmfHfXPJ4YuUXutzsdyWO7TDHDhVziw&s" class="gallery-img shadow" alt="Tribal Showcase">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://mindanews.com/wp-content/uploads/2025/06/12naliyagan.jpg" class="glightbox">
+                    <img src="https://mindanews.com/wp-content/uploads/2025/06/12naliyagan.jpg" class="gallery-img shadow" alt="Festival Ritual">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 2px;">PROVINCE OF AGUSAN DEL SUR</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

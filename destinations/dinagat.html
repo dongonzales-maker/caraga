@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dinagat Islands | Mystical Island Paradise</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --mystic-blue: #1e3a8a;
+            --quartz-gray: #64748b;
+            --lagoon-cyan: #0ea5e9;
+            --mist-bg: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--mist-bg);
+            color: #1e293b;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--mystic-blue);
+        }
+
+        /*Hero*/
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(30, 58, 138, 0.5), rgba(30, 58, 138, 0.5)), 
+                        url('https://images.esquiremag.ph/esquiremagph/images/2024/08/15/dinagat-islands-main-1723721384.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(5px);
+            border-bottom: 2px solid var(--lagoon-cyan);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--mystic-blue) !important;
+            font-weight: 700;
+        }
+
+        /* Card Layout */
+        .main-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: -100px;
+            box-shadow: 0 20px 40px rgba(30, 58, 138, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .info-pill {
+            background: #e0f2fe;
+            color: var(--mystic-blue);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--lagoon-cyan);
+        }
+
+        /* Time Section */
+        .time-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 15px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .time-card:hover {
+            border-color: var(--lagoon-cyan);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            background: var(--mystic-blue);
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.03);
+            filter: saturate(1.2);
+        }
+
+        footer {
+            background: var(--mystic-blue);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Dinagat Islands</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: #bae6fd;">The Province of Mystical Wonder</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="info-pill"><i class="fas fa-gem me-2"></i>Hidden Gem</span>
+                <h2 class="mb-4">Untouched, Unspoiled, Unforgettable</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Dinagat Islands</strong> are a sanctuary of raw natural beauty. Unlike the more commercialized hubs, this province offers a quiet, spiritual connection to nature. From the enigmatic <strong>Bababu Lake</strong>—with its unique underwater salt-and-freshwater layers—to the towering karst formations of <strong>Pangabangan</strong>, Dinagat is a playground for those who seek the path less traveled.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: var(--mist-bg); border-left: 4px solid var(--mystic-blue);">
+                    <h5 class="fw-bold mb-3">Island Highlights</h5>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-white text-dark border px-3 py-2 rounded-pill"><i class="fas fa-anchor me-1 text-primary"></i> Island Hopping</span>
+                        <span class="badge bg-white text-dark border px-3 py-2 rounded-pill"><i class="fas fa-swimmer me-1 text-primary"></i> Secret Lagoons</span>
+                        <span class="badge bg-white text-dark border px-3 py-2 rounded-pill"><i class="fas fa-mountain me-1 text-primary"></i> Karst Cliffs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 When to Set Sail</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="time-card">
+                            <div class="icon-box"><i class="fas fa-sun"></i></div>
+                            <h6 class="fw-bold">Summer Peak</h6>
+                            <p class="small text-muted mb-0">March – May. Glass-like waters and perfect visibility for snorkeling.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="time-card">
+                            <div class="icon-box"><i class="fas fa-wind"></i></div>
+                            <h6 class="fw-bold">Dry Season</h6>
+                            <p class="small text-muted mb-0">June – August. Great for trekking to scenic viewpoints and ridge exploration.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="time-card">
+                            <div class="icon-box"><i class="fas fa-cloud-sun"></i></div>
+                            <h6 class="fw-bold">Cool Travel</h6>
+                            <p class="small text-muted mb-0">Dec – Feb. Enjoy a breeze-filled escape with significantly fewer crowds.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="time-card">
+                            <div class="icon-box"><i class="fas fa-exclamation-triangle"></i></div>
+                            <h6 class="fw-bold">Monsoon Note</h6>
+                            <p class="small text-muted mb-0">Sept – Nov. Expect intermittent rains; best for flexible travelers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white">
+    <div class="container">
+        <h2 class="text-center mb-5">Province Gallery</h2>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <a href="https://i0.wp.com/joansfootprints.com/wp-content/uploads/2022/05/b12-32-1024x576.jpg?resize=1024%2C576&ssl=1" class="glightbox">
+                    <img src="https://i0.wp.com/joansfootprints.com/wp-content/uploads/2022/05/b12-32-1024x576.jpg?resize=1024%2C576&ssl=1" class="gallery-img shadow" alt="Pangabangan Island">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://dinagatislands.com.ph/wp-content/uploads/2023/04/gallery-image-20-1200x800-original.jpg" class="glightbox">
+                    <img src="https://dinagatislands.com.ph/wp-content/uploads/2023/04/gallery-image-20-1200x800-original.jpg" class="gallery-img shadow" alt="Bitaog Beach">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://mindanews.com/wp-content/uploads/2018/03/25bluelagoon11.jpg" class="glightbox">
+                    <img src="https://mindanews.com/wp-content/uploads/2018/03/25bluelagoon11.jpg" class="gallery-img shadow" alt="Blue Lagoon">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3" style="letter-spacing: 1px;">MYSTICAL DINAGAT</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>

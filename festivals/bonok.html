@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bonok-Bonok Festival | Surigao City</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bonok-blue: #0077b6;
+            --bonok-gold: #ffb703;
+            --ocean-dark: #023e8a;
+            --sand-light: #fffcf2;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--sand-light);
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--ocean-dark);
+        }
+
+        /* Hero Section */
+        .inner-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(2, 62, 138, 0.4), rgba(2, 62, 138, 0.4)), 
+                        url('https://www.rappler.com/tachyon/2024/09/bonok-bonok-05-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .custom-nav {
+            background: rgba(255, 255, 255, 0.95) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid var(--bonok-gold);
+        }
+
+        .custom-nav .navbar-brand {
+            color: var(--bonok-blue) !important;
+            font-weight: 700;
+        }
+
+        /* Main Card */
+        .main-card {
+            background: white;
+            border-radius: 25px;
+            padding: 45px;
+            margin-top: -100px;
+            box-shadow: 0 20px 50px rgba(0, 119, 182, 0.1);
+            position: relative;
+            z-index: 10;
+        }
+
+        .fest-info-pill {
+            background: #caf0f8;
+            color: var(--ocean-dark);
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--bonok-blue);
+        }
+
+        /* Highlight Boxes */
+        .fest-highlight {
+            background: #fdfdfd;
+            border: 1px solid #e9ecef;
+            padding: 25px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .fest-highlight:hover {
+            border-color: var(--bonok-gold);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 183, 3, 0.15);
+        }
+
+        .fest-icon {
+            font-size: 2.2rem;
+            color: var(--bonok-gold);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+        }
+
+        .gallery-img:hover {
+            transform: scale(1.05);
+            filter: brightness(1.1) saturate(1.2);
+        }
+
+        footer {
+            background: var(--ocean-dark);
+            color: white;
+            padding: 50px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-light custom-nav fixed-top">
+    <div class="container">
+        <a href="../index.html" class="navbar-brand">
+            <i class="fas fa-arrow-left me-2"></i>Back
+        </a>
+    </div>
+</nav>
+
+<section class="inner-hero text-white d-flex align-items-center justify-content-center">
+    <div class="text-center">
+        <h1 class="display-3 fw-bold text-white mb-0">Bonok-Bonok</h1>
+        <p class="lead text-uppercase tracking-widest" style="color: var(--bonok-gold);">Maradjaw Karadjaw Festival</p>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="main-card">
+        <div class="row g-5">
+            <div class="col-lg-6">
+                <span class="fest-info-pill"><i class="fas fa-sun me-2"></i>Harvest & Gratitude</span>
+                <h2 class="mb-4">The Rhythm of Surigao</h2>
+                <p class="text-muted lh-lg">
+                    The <strong>Bonok-Bonok Maradjaw Karadjaw Festival</strong> is a celebrated cultural event in Surigao City, held every <strong>September 9th</strong> in honor of San Nicolas de Tolentino. The name "Bonok-Bonok" mimics the sound of heavy rain—a symbol of blessing—while "Maradjaw Karadjaw" translates to "all is well" or "very good."
+                </p>
+                <p class="text-muted lh-lg">
+                    This festival is a deep-rooted tribute to the Mamanwa tribe's ancient rituals. It features vibrant street dancing where participants showcase fast-paced, rhythmic footwork and swirling motions, representing the community’s resilience and gratitude for a bountiful harvest.
+                </p>
+                
+                <div class="mt-4 p-4 rounded-4" style="background: #fff9db; border-left: 5px solid var(--bonok-gold);">
+                    <h6 class="fw-bold mb-1"><i class="fas fa-map-marker-alt text-danger me-2"></i>Surigao City, Surigao del Norte</h6>
+                    <p class="small mb-0 text-dark">Watch the Grand Street Parade at the City Boulevard for the best views of the coastal celebration.</p>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="h4 mb-4 fw-bold">📅 Festival Experience</h3>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="fest-highlight">
+                            <i class="fas fa-users fest-icon"></i>
+                            <h6 class="fw-bold">Mamanwa Heritage</h6>
+                            <p class="small text-muted mb-0">Experience the authentic movements and indigenous chants inspired by the Mamanwa people.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fest-highlight">
+                            <i class="fas fa-palette fest-icon"></i>
+                            <h6 class="fw-bold">Golden Costumes</h6>
+                            <p class="small text-muted mb-0">Contingents wear elaborate, shimmering gold and blue outfits that represent the city's rich history and seafaring spirit.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fest-highlight">
+                            <i class="fas fa-drum fest-icon"></i>
+                            <h6 class="fw-bold">Day-long Parade</h6>
+                            <p class="small text-muted mb-0">The celebration lasts from dawn until dusk, featuring street theater and competitive dance showdowns.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="fest-highlight">
+                            <i class="fas fa-utensils fest-icon"></i>
+                            <h6 class="fw-bold">Surigao Feast</h6>
+                            <p class="small text-muted mb-0">Taste local favorites like <em>Sayongsong</em> and <em>Poot-Poot</em> during the city-wide fiesta.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-container bg-white py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">Festival Colors</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjf9frsxg-IoDiMDiqF6m9_oVs55PKqF9riQ&s" class="glightbox">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjf9frsxg-IoDiMDiqF6m9_oVs55PKqF9riQ&s" class="gallery-img shadow" alt="Street Dancers">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://businessmirror.com.ph/wp-content/uploads/2025/09/festi-champs-carascians-performing-arts-.jpeg" class="glightbox">
+                    <img src="https://businessmirror.com.ph/wp-content/uploads/2025/09/festi-champs-carascians-performing-arts-.jpeg" class="gallery-img shadow" alt="Festival Costume Detail">
+                </a>
+            </div>
+            <div class="col-md-4">
+                <a href="https://www.rappler.com/tachyon/2024/09/bonok-bonok-001-scaled.jpg?fit=1024%2C1024" class="glightbox">
+                    <img src="https://www.rappler.com/tachyon/2024/09/bonok-bonok-001-scaled.jpg?fit=1024%2C1024" class="gallery-img shadow" alt="Boulevard Parade">
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container text-center">
+        <h4 class="mb-3">SURIGAO CITY CULTURAL PRIDE</h4>
+        <p class="mb-0 small opacity-75">Developed by: Don Aldrich B. Gonzales</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+    const lightbox = GLightbox({ selector: '.glightbox' });
+</script>
+
+</body>
+</html>
